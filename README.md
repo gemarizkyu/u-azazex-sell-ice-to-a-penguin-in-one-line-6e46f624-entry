@@ -16,4 +16,4 @@ Writes the pitch to `/output/entry.txt` (196 characters, no trailing newline). D
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
